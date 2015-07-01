@@ -10,6 +10,7 @@ While PatternGuide does its best to not define specific coding structures or met
 
 In this example, we'll use the `checkbox` element of the `form` elements group.
 
+```text
 | --src/
 |    |--elements/
 |         |--forms/
@@ -24,7 +25,7 @@ In this example, we'll use the `checkbox` element of the `form` elements group.
 |                 |--view/
 |                     |--checkbox.ejs # Many supported templating frameworks
 |                 |--config.hson
-
+```
 
 
 
