@@ -4,7 +4,7 @@ PatternGuide's documentation syntax is heavily based on [KSS](http://warpspire.c
 
 The approach to documentation inside PatternGuide has been one focused on integrating the process into normal workflows, whenever possible. This is easier on the development side. However, interesting features in PatternGuide (annotations layer) that are easily driven within Markdown documentation make the process easy for interaction and visual designers to add specs and integrate as part of their normal workflows.
 
-While PatternGuide does its best to not define specific coding structures or methodologies, there is a specific directory structure that things follow in order for the whole system to operate.
+While PatternGuide does its best to not define specific coding structures or methodologies, there are certain directory (and some file) structures that things follow in order for the whole system to operate.
 
 ### Directory and File structure of an item (element, module, pattern)
 
@@ -50,3 +50,12 @@ There are currently 3 planned properties to be supported in this block:
   * Text string to be used as the text for the menu item.
 * **pageTitle** | String | default: linkText
   * Text string to be used for the page `<title>`. Defaults to the value of `linkText`.
+
+#### `scripts/`
+
+The `scripts/` directory is meant to hold any JavaScript assets for the specific item in question. PatternGuide tries to take an unbiased approach into how you develop your specific JavaScript modules. We do use WebPack to pull everything together. Check out the [motivation behind WebPack](http://webpack.github.io/docs/motivation.html) as to why.
+
+##### Specific Documentation Syntax in your JavaScript
+
+As we mentioned at the start, PatternGuide's documentation syntax is heavily inspired by KSS. Due to that, there are certain types of documentation pieces that you can add to your JavaScript files to allow for automatic inclusion in the overall generated living style guide.
+
