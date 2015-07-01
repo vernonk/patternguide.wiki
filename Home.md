@@ -27,5 +27,26 @@ In this example, we'll use the `checkbox` element of the `form` elements group.
 |                 |--config.hson
 ```
 
+#### `docs/`
 
+The `docs/` directory can hold a series of Markdown documentation files and resources. These assets can be named and stored according to your preferences. Each Markdown file, has access to YAML style configuration blocks that can go at the top of each file. Here's an example:
 
+```markdown
+---
+docType: annotations
+linkText: Usage
+pageTitle: Usage patterns of checkboxes
+---
+
+# Start of my doc file
+
+```
+
+There are currently 3 planned properties to be supported in this block:
+
+* **docType** | String | default: normal | "normal", "annotations"
+  * "annotations" type will open alternate features inside of the documentation to allow visual and interaction designers the ability to add on-screen annotation layers to examples and prototypes. This will be more heavily documented as the functionality is completed.
+* **linkText** | String | default: "Link Text"
+  * Text string to be used as the text for the menu item.
+* **pageTitle** | String | default: linkText
+  * Text string to be used for the page `<title>`. Defaults to the value of `linkText`.
