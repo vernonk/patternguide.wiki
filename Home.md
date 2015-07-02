@@ -60,3 +60,15 @@ Due to PatternGuide's use of webpack, you can use CommonJS or AMD style modules.
 ##### Specific Documentation Syntax in your JavaScript
 
 To be biased in coding style, it's important that any in-code pieces used to drive the living style guide are pulled from documentation patterns rather than coding conventions. In an attempt to follow common styles, PatternGuide's documentation syntax follows a similar tagging format [found in DocumentJS](http://documentjs.com/docs/documentjs.tags.html) but will not initially be as verbose. Visit the [[Inline Documentation Tags]] page to learn about all the specific documentation tags.
+
+#### `styles/`
+
+While you can have any number of Sass files in your styles directory (and plain 'ol CSS should work for you as well if you roll that way), there are **2 specific files** that PatternGuide does require in order to bring everything together.
+
+##### `itemname.scss`
+
+The first file needed is the one specific to the item itself. Whether this be just a file of `@import`'s or this your main style file, it simply is required to have a known point of source reference. 
+
+##### `variables.scss`
+
+Each and every item that should leverage the designer tool, should include a `variables.scss` file. The variables in this file will be used as those values that designers have access to update and change via the designer tool. Abstract what pieces you can to allow for easier collaboration, and better long term maintenance of the overall library.
