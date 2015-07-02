@@ -1,8 +1,8 @@
 ## PatternGuide Documentation Syntax
 
-PatternGuide's documentation syntax is heavily based on [KSS](http://warpspire.com/kss/syntax/) (Knyle Style Sheets), but extended to more than just CSS documentation. PatternGuide's documentation syntax is meant to cover the entirety of the system. The goal, to create a living style guide tied to in-code documentation as well as Markdown files you determine.
+PatternGuide's documentation syntax is meant to cover the entirety of the system. The goal, to create a living style guide tied to in-code documentation as well as Markdown files you decide on, with menu systems based on your easy configurations.
 
-The approach to documentation inside PatternGuide has been one focused on integrating the process into normal workflows, whenever possible. This is easier on the development side. However, interesting features in PatternGuide (annotations layer) that are easily driven within Markdown documentation make the process easy for interaction and visual designers to add specs and integrate as part of their normal workflows.
+The approach to documentation inside PatternGuide has been one focused on integrating the process into normal workflows, whenever possible. This is easier on the development side. However, interesting features in PatternGuide (annotations layer, designer UI tool, etc) that are easily driven within Markdown documentation make the process easy for interaction and visual designers to add specs and integrate as part of their normal workflows.
 
 While PatternGuide does its best to not define specific coding structures or methodologies, there are certain directory (and some file) structures that things follow in order for the whole system to operate.
 
@@ -59,5 +59,4 @@ Due to PatternGuide's use of webpack, you can use CommonJS or AMD style modules.
 
 ##### Specific Documentation Syntax in your JavaScript
 
-As we mentioned at the start, PatternGuide's documentation syntax is heavily inspired by KSS. Due to that, there are certain types of documentation pieces that you can add to your JavaScript files to allow for automatic inclusion in the overall generated living style guide.
-
+To be biased in coding style, it's important that any in-code pieces used to drive the living style guide are pulled from documentation patterns rather than coding conventions. In an attempt to follow common styles, PatternGuide's documentation syntax follows a similar tagging format [found in DocumentJS](http://documentjs.com/docs/documentjs.tags.html) but will not initially be as verbose. Visit the [[Inline Documentation Tags]] page to learn about all the specific documentation tags.
