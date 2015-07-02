@@ -53,7 +53,9 @@ There are currently 3 planned properties to be supported in this block:
 
 #### `scripts/`
 
-The `scripts/` directory is meant to hold any JavaScript assets for the specific item in question. PatternGuide tries to take an unbiased approach into how you develop your specific JavaScript modules. We do use WebPack to pull everything together. Check out the [motivation behind WebPack](http://webpack.github.io/docs/motivation.html) as to why.
+The `scripts/` directory is meant to hold any JavaScript assets for the specific item in question. PatternGuide tries to take an unbiased approach into how you develop your specific JavaScript modules. We do use webpack to pull everything together. Check out the [motivation behind webpack](http://webpack.github.io/docs/motivation.html) as to why.
+
+Due to PatternGuide's use of webpack, you can use CommonJS or AMD style modules. You can also feel free to simply go old school if you don't want to pack pieces up (although I advise against that). We won't dive in to the overall syntax behind these here. A good place to start would be learning more about [what webpack it is](http://webpack.github.io/docs/what-is-webpack.html).
 
 ##### Specific Documentation Syntax in your JavaScript
 
