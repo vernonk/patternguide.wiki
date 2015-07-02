@@ -59,6 +59,38 @@ parameters | type   | default | description
 url        | String | `""`    | URL that link should point to
 linkText   | String | `""`    | Text used for display of link
 
+### @option
+
+Details the properties of an object in a @param tag.
+
+parameters  | type               | default  | description
+----------  | ------------------ | -------- | ----------------------
+type        | String             | `String` | Specifies the expected type for the option.
+name        | String             | `""`     | Specifies the name of the option.
+default     | _option defines_ | `""`     | Specifies the default value of the option.
+description | String | `""`      | Text that describes the option.
+
+### @param
+
+Defines an expected parameter. This can be used for Sass mixins, JavaScript functions, as well as View certain template variables. Certain pieces of your view may simply use the @option tag to detail the option.
+
+parameters  | type               | default  | description
+----------  | ------------------ | -------- | ----------------------
+type        | String             | `String` | Specifies the expected type for the parameter.
+name        | String             | `""`     | Specifies the name of the parameter.
+default     | _option defines_ | `""`     | Specifies the default value of the parameter.
+description | String | `""`      | Text that describes the parameter.
+
+### @property
+
+Describes the property of an object.
+
+parameters  | type               | default  | description
+----------  | ------------------ | -------- | ----------------------
+name        | String             | `""`     | Specifies the name of the option.
+type        | String             | `String` | Specifies the expected type for the option.
+displayName | String             | `""`     | Text to use as display text.
+
 
 ## CSS / Sass Tags
 
