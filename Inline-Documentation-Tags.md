@@ -45,10 +45,20 @@ Any content following the @description tag is treated as Markdown and is display
 
 ### @iframe
 
+Inserts an iframe into the style guide page.
+
 parameters | type   | default | description
 ---------- | ------ | ------- | ----------------------
 src        | String | `""`    | Adds an iframe to the style guide page.
 height     | Number | `300`   | Specifies the height of the included iframe.
+
+### @inherits
+
+Shows that the currently documented section inherits from something else. This can be different depending upon the context. In JavaScript, this may be another constructor function. In Sass, this may be an extension of another selector or component.
+
+parameters | type   | default | description
+---------- | ------ | ------- | ----------------------
+name       | String | `""`    | Text that specifies inheritance point.
 
 ### @link
 
@@ -67,7 +77,7 @@ parameters  | type               | default  | description
 ----------  | ------------------ | -------- | ----------------------
 type        | String             | `String` | Specifies the expected type for the option.
 name        | String             | `""`     | Specifies the name of the option.
-default     | _option defines_ | `""`     | Specifies the default value of the option.
+default     | __Option Defines__ | `""`     | Specifies the default value of the option.
 description | String | `""`      | Text that describes the option.
 
 ### @param
@@ -78,7 +88,7 @@ parameters  | type               | default  | description
 ----------  | ------------------ | -------- | ----------------------
 type        | String             | `String` | Specifies the expected type for the parameter.
 name        | String             | `""`     | Specifies the name of the parameter.
-default     | _option defines_ | `""`     | Specifies the default value of the parameter.
+default     | __Option Defines__ | `""`     | Specifies the default value of the parameter.
 description | String | `""`      | Text that describes the parameter.
 
 ### @property
@@ -91,6 +101,15 @@ name        | String             | `""`     | Specifies the name of the option.
 type        | String             | `String` | Specifies the expected type for the option.
 displayName | String             | `""`     | Text to use as display text.
 
+### @ticket
+
+Reference number or string to ticket tracking software. Adds ability to create references to actual ticketed work in library.
+
+parameters  | type               | default  | description
+----------  | ------------------ | -------- | ----------------------
+id          | String             | `""`     | Specifies the ticket id.
+url         | String             | `""`     | Specifies a reference URL.
+type        | String             | `""`     | Specifies ticketing system (e.g. "Jira")
 
 ## CSS / Sass Tags
 
@@ -118,12 +137,21 @@ modifiers  | Array  | `[]`    | Array that specifies various CSS modifier states
 
 The following tags are specific to your JavaScript files.
 
+### @constructor
 
-@tag name    | parameters           | default         | description
------------- | -------------------- | --------------- | ----------- 
-@constructor | name {STRING}        | `Function.name` | Denotes a constructor function, the `name` parameter should be supplied if the name cannot be determined normally.
-@function    | name {STRING}        | `Function.name` | Denotes a function, the `name` parameter should be supplied if the name cannot be determined normally
-             | displayName {STRING} | ""              | Alternative name to display in the style guide
-@inherits    | name {STRING}        | `.constructor`  | Shows that the current function inherits from another function.   
+Denotes a constructor function.
 
+parameters  | type   | default         | description
+----------- | ------ | --------------- | -------------------------------
+name        | String | `Function.name` | The `name` parameter should be supplied if the function name cannot be determined normally.
+displayName | String | `""`            | Alternate display name for style guide.
+
+### @function
+
+Denotes a function or method
+
+parameters  | type   | default         | description
+----------- | ------ | --------------- | -------------------------------
+name        | String | `Function.name` | The `name` parameter should be supplied if the function name cannot be determined normally.
+displayName | String | `""`            | Alternate display name for style guide.
 
