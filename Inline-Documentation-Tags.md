@@ -16,7 +16,7 @@ Here is a quick example of using tags in a Sass file. This same approach would a
 
 ```
 
-## General Tags
+# General Tags
 
 These tags are supported in all inline file types.
 
@@ -32,6 +32,14 @@ authors    | Array | `[]`    | Array of author names.
 
 Any content following the @body tag is treated as Markdown and is displayed after the title, meta, description, signature and any API related content in the style guide.
 
+### @compatibility
+
+Provides a summary of browser and/or device support this item in question provides.
+
+parameters    | type   | default      | description
+------------- | ------ | ------------ | ----------------------
+compatibility | String | `"Untested"` | Text that describes what type of browser and/or device support a user should expect to receive.
+
 ### @deprecated
 
 parameters | type   | default | description
@@ -42,6 +50,16 @@ descripton | String | `""`    | Text that describes the deprecation.
 ### @description
 
 Any content following the @description tag is treated as Markdown and is displayed immediately after the title and meta information of the item.
+
+The description should be plain, and easy to read and understand. It should clearly explain the context at hand, giving guidance towards an easier path through the particular piece in question.
+
+### @experimental
+
+Indicate a feature, or item, as experimental. This can be useful when adding new patterns before launch, or during A/B testing efforts.
+
+parameters  | type               | default  | description
+----------  | ------------------ | -------- | ----------------------
+description | String             | `""`     | Text that describes the nature of the experiment.
 
 ### @iframe
 
@@ -111,7 +129,7 @@ id          | String             | `""`     | Specifies the ticket id.
 url         | String             | `""`     | Specifies a reference URL.
 type        | String             | `""`     | Specifies ticketing system (e.g. "Jira")
 
-## CSS / Sass Tags
+# CSS / Sass Tags
 
 The following tags are specific to your Sass or CSS files.
 
@@ -132,8 +150,7 @@ parameters | type   | default | description
 ---------- | ------ | ------- | ----------------------
 modifiers  | Array  | `[]`    | Array that specifies various CSS modifier states.
 
-
-## JavaScript Tags
+# JavaScript Tags
 
 The following tags are specific to your JavaScript files.
 
@@ -154,4 +171,23 @@ parameters  | type   | default         | description
 ----------- | ------ | --------------- | -------------------------------
 name        | String | `Function.name` | The `name` parameter should be supplied if the function name cannot be determined normally.
 displayName | String | `""`            | Alternate display name for style guide.
+
+### @return
+
+Describes a function's return value.
+
+parameters  | type               | default  | description
+----------  | ------------------ | -------- | ----------------------
+type        | String             | `String` | Specifies the type of return value.
+description | String             | `""`     | Text that describes the return value.
+
+### @signature
+
+Describes a signature for a function. There can be multiple signatures per function. If there are multiple signatures, please consider providing the optional `description` string.
+
+parameters  | type               | default  | description
+----------  | ------------------ | -------- | ----------------------
+signature   | String             | `""`     | Example string of how a function should be invoked.
+description | String             | `""`     | Text that describes the behavior of the signature.
+
 
