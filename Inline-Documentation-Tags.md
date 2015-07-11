@@ -6,9 +6,26 @@ PatternGuide parses your source file documentation to pull together various dyna
 
 The following comment syntax styles are supported in CSS/Sass, JavaScript, and View files:
 
-* `<!-- @tagname -->`
-* `// @tagname`
-* `/* @tagname */` (includes common `/**` starting style)
+* **HTML Comment Syntax (multiline supported):** `<!-- @tagname -->`
+* **Single line comments:** `// @tagname`
+* **Multiline Comments:** Common multiline comment styles are supported
+
+```javascript
+/**
+* Common multiline styles are supported.
+**/
+
+/* on one line */
+
+/*
+Some space
+*/
+
+/*********
+All the stars you want!
+Even in your *comment* if you want.
+**********/
+```
 
 ## A quick example
 
