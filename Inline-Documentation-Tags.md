@@ -183,6 +183,14 @@ modifiers  | Array  | `[]`    | Array that specifies various CSS modifier states
 
 The following tags are specific to your JavaScript files.
 
+### @argument
+
+Denotes an argument that is passed to a callback function. Use the @description tag to detail the argument.
+
+parameters  | type               | default  | description
+----------  | ------------------ | -------- | ----------------------
+name        | String             | `""`     | Specifies the name of the argument.
+
 ### @constructor
 
 Denotes a constructor function.
