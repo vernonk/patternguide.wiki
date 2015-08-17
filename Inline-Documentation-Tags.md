@@ -4,44 +4,40 @@ Tags are PatternGuide's way of allowing inline comments within your Sass or Java
 
 PatternGuide parses your source file documentation to pull together various dynamic pieces. Don't worry about all of your comments falling into these patterns. Comment your code just as you always have. Only when you want to define something as a piece of living documentation, follow the PatternGuide tag syntax. 
 
-The following comment syntax styles are supported in CSS/Sass, JavaScript, and View files:
+The following comment syntax styles are supported:
 
 * **HTML Comment Syntax (multiline supported):** `<!-- @tagname -->`
 * **Single line comments:** `// @tagname`
 * **Multiline Comments:** Common multiline comment styles are supported
-
-```javascript
-/**
-* Common multiline styles are supported.
-**/
-
-/* on one line */
-
-/*
-Some space
-*/
-
-/*********
-All the stars you want!
-Even in your *comment* if you want.
-**********/
-```
 
 ## A quick example
 
 Here is a quick example of using tags in a Sass file. This same approach would apply to your JavaScript and View files as well.
 
 ```scss
-// @version 1.0.1
-// @description
-// Various call-to-action buttons
-// @authors [ "Vernon Kesner" ]
-// @modifiers [
-//  {
-//    state: ".icon:hover",
-//    description: "Icon hover state for CTA buttons"
-//  }
-// ]
+/**
+@version 1.0.1
+@description
+Manageable by designers and developers from a simple UI
+that generates based off of comment structures in your Sass
+Anything included in a multiline comment, like this one, that starts with 2 **
+will be treated as content.
+Multiline breaks start a new paragraph of content.
+
+@authors [ "Vernon Kesner" ]
+@modifiers [
+  {
+    state: ".icon:hover",
+    description: "Icon hover state for CTA buttons"
+  }
+]
+**/
+
+/**
+@body
+# Some actual page content
+This is all treated like Markdown.
+**/
 
 ```
 
