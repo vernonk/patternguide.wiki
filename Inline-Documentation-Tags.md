@@ -192,6 +192,15 @@ parameters  | type   | default         | description
 name        | String | `Function.name` | The `name` parameter should be supplied if the function name cannot be determined normally.
 displayName | String | `""`            | Alternate display name for style guide.
 
+### @event
+
+Denotes an event that is triggered by the JavaScript component. This event and its details will be added to the events section of the JavaScript portion of the style guide. This assumes DOM based event triggers, but could also be used in a larger dispatcher type environment (like a Flux setup) to detail various actions. Use the `@description` tag to detail other specifics like these.
+
+parameters  | type   | default | description
+----------- | ------ | --------| -------------------------------
+name        | String | `""` | The event name that users can listen for
+selector | String | `""` | Selector describing node where event will be triggered
+
 ### @function
 
 Denotes a function or method
